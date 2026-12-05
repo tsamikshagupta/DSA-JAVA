@@ -72,6 +72,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0136-single-number](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0152-maximum-product-subarray) |
@@ -312,6 +313,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0131-palindrome-partitioning](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0198-house-robber) |
@@ -732,6 +734,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0133-clone-graph](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0140-word-break-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0149-max-points-on-a-line) |
@@ -836,6 +839,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0131-palindrome-partitioning](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0179-largest-number) |
@@ -1110,6 +1114,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0113-path-sum-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0257-binary-tree-paths) |
@@ -1129,6 +1134,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | ------- |
 | [0070-climbing-stairs](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0140-word-break-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0241-different-ways-to-add-parentheses) |
 | [1013-fibonacci-number](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/1013-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/1137-n-th-tribonacci-number) |
@@ -1724,6 +1730,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 |  |
 | ------- |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0212-word-search-ii) |
