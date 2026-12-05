@@ -910,6 +910,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [3174-clear-digits](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3174-clear-digits) |
 | [3227-vowels-game-in-a-string](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3227-vowels-game-in-a-string) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3606-coupon-code-validator](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3606-coupon-code-validator) |
 | [3713-longest-balanced-substring-i](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3713-longest-balanced-substring-i) |
 | [3714-longest-balanced-substring-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3714-longest-balanced-substring-ii) |
@@ -1079,6 +1080,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [2390-removing-stars-from-a-string](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/2390-removing-stars-from-a-string) |
 | [2751-robot-collisions](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/2751-robot-collisions) |
 | [3174-clear-digits](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3174-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Backtracking
 |  |
 | ------- |
@@ -1267,6 +1269,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [3433-count-mentions-per-user](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3433-count-mentions-per-user) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Breadth-First Search
