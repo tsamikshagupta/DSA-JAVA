@@ -310,6 +310,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -833,6 +834,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0126-word-ladder-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0168-excel-sheet-column-title) |
