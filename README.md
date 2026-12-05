@@ -34,6 +34,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0047-permutations-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0055-jump-game) |
@@ -1091,6 +1092,7 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 | [0040-combination-sum-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0078-subsets) |
@@ -1750,4 +1752,8 @@ The purpose of this repository is to strengthen my **problem-solving skills** an
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0173-binary-search-tree-iterator) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/tsamikshagupta/DSA-JAVA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
